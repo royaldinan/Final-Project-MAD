@@ -55,7 +55,7 @@ app/src/main/java/com/euforia/app/
 
 ## Team Members
 
-| Name | Student ID | Role |
+| Name | Student ID | Contributions |
 | :--- | :--- | :--- |
 | Ferdinand Manurung | 001202500056 | Firebase Integration & Documentation |
 | Rahsya Benova Akbar | 001202500001 | UI/UX, XML & Compose Layouts |
