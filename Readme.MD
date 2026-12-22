@@ -59,4 +59,4 @@ app/src/main/java/com/euforia/app/
 | :--- | :--- | :--- |
 | Ferdinand Manurung | 001202500056 | Firebase Integration & Documentation |
 | Rahsya Benova Akbar | 001202500001 | UI/UX, XML & Compose Layouts |
-| Yarisunal Firdaus | 001202500009 | Activity Logic, Intent & Form Handling |
+| Yarisunal Firdaus | 001202500008 | Activity Logic, Intent & Form Handling |
