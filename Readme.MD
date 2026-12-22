@@ -50,7 +50,7 @@ app/src/main/java/com/euforia/app/
 
 1. Clone this repository and open the project root in Android Studio.
 2. Add your own `google-services.json` file inside `app/` (register package name `com.euforia.app.debug` for debug builds or `com.euforia.app` for release builds).
-3. In Firebase Console, enable **Authentication (Email/Password)** and **Cloud Firestore**.
+3. Set up your fire base account, In Firebase Console, enable **Authentication (Email/Password)** and **Cloud Firestore**.
 4. Sync Gradle and run the `app` configuration on an Android device or emulator (API 24+).
 
 ## Team Members
