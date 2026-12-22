@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="euforia_bg">#07060C</color>
+    <color name="euforia_surface">#0F0D17</color>
+    <color name="euforia_card">#15121F</color>
+    <color name="euforia_brand">#A56BFF</color>
+    <color name="euforia_brand_strong">#7A2BF8</color>
+    <color name="euforia_accent">#CA8BF6</color>
+    <color name="euforia_white">#F6F3ED</color>
+</resources>

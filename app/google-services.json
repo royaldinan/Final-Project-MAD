@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1052101581290",
+    "project_id": "euforia-ffb5d",
+    "storage_bucket": "euforia-ffb5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052101581290:android:d002e7866c2d971d71ba93",
+        "android_client_info": {
+          "package_name": "com.euforia.app.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_SW5or6PxZu2u-x-_9gTPGQQzCpPftas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
