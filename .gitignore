@@ -16,6 +16,6 @@ local.properties
 Thumbs.db
 *.log
 
-# Temporary files
+# Temporary files TO BE REMOVED
 /externalNativeBuild
 /.cxx
