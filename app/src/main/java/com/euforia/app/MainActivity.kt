@@ -397,30 +397,36 @@ private fun EuforiaApp(
                     modifier = Modifier
                         .fillMaxWidth()
                         .background(EuforiaSurface)
-                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                        .padding(horizontal = 10.dp, vertical = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
+                    Row(
+                        modifier = Modifier.weight(1f),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
                         if (canGoBack) {
                             IconButton(
                                 onClick = { webView?.goBack() },
-                                modifier = Modifier.size(36.dp)
+                                modifier = Modifier.size(30.dp)
                             ) {
                                 Icon(
                                     imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
                                     contentDescription = "Kembali",
-                                    tint = EuforiaText
+                                    tint = EuforiaText,
+                                    modifier = Modifier.size(18.dp)
                                 )
                             }
-                            Spacer(modifier = Modifier.width(4.dp))
+                            Spacer(modifier = Modifier.width(2.dp))
                         }
                         EuforiaWordmark(
-                            iconSize = 28.dp,
-                            fontSize = 15.sp,
+                            iconSize = 22.dp,
+                            fontSize = 13.sp,
                             modifier = Modifier.clickable { navigateToRoute("/") }
                         )
                     }
+
+                    Spacer(modifier = Modifier.width(6.dp))
 
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         // Paket Kontrak 1 Bulan (Corporate Media Retainer)
@@ -432,56 +438,58 @@ private fun EuforiaApp(
                                 .clickable {
                                     context.startActivity(Intent(context, SubscriptionActivity::class.java))
                                 }
-                                .padding(horizontal = 10.dp, vertical = 5.dp),
+                                .padding(horizontal = 8.dp, vertical = 4.dp),
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Icon(
                                 imageVector = Icons.Rounded.WorkspacePremium,
                                 contentDescription = "Paket 1 Bulan",
                                 tint = EuforiaAccent,
-                                modifier = Modifier.size(15.dp)
+                                modifier = Modifier.size(13.dp)
                             )
-                            Spacer(modifier = Modifier.width(4.dp))
+                            Spacer(modifier = Modifier.width(3.dp))
                             Text(
                                 text = "Paket 1 Bln",
                                 color = EuforiaText,
-                                fontSize = 11.sp,
-                                fontWeight = FontWeight.SemiBold
+                                fontSize = 10.5.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                maxLines = 1,
+                                softWrap = false
                             )
                         }
 
-                        Spacer(modifier = Modifier.width(4.dp))
+                        Spacer(modifier = Modifier.width(2.dp))
 
                         IconButton(
                             onClick = { showFirebaseSheet = true },
-                            modifier = Modifier.size(34.dp)
+                            modifier = Modifier.size(30.dp)
                         ) {
                             Icon(
                                 imageVector = Icons.Rounded.CloudSync,
                                 contentDescription = "Data & Firebase",
                                 tint = EuforiaAccent,
-                                modifier = Modifier.size(19.dp)
+                                modifier = Modifier.size(18.dp)
                             )
                         }
 
                         Box {
                             IconButton(
                                 onClick = { showNotificationsSheet = true },
-                                modifier = Modifier.size(34.dp)
+                                modifier = Modifier.size(30.dp)
                             ) {
                                 Icon(
                                     imageVector = Icons.Rounded.Notifications,
                                     contentDescription = "Notifikasi",
                                     tint = EuforiaText,
-                                    modifier = Modifier.size(19.dp)
+                                    modifier = Modifier.size(18.dp)
                                 )
                             }
                             if (unreadCount > 0) {
                                 Box(
                                     modifier = Modifier
                                         .align(Alignment.TopEnd)
-                                        .padding(top = 5.dp, end = 5.dp)
-                                        .size(8.dp)
+                                        .padding(top = 4.dp, end = 4.dp)
+                                        .size(7.dp)
                                         .background(EuforiaBrand, CircleShape)
                                 )
                             }
@@ -494,25 +502,25 @@ private fun EuforiaApp(
                                 }
                                 context.startActivity(intent)
                             },
-                            modifier = Modifier.size(34.dp)
+                            modifier = Modifier.size(30.dp)
                         ) {
                             Icon(
                                 imageVector = Icons.Rounded.AccountCircle,
                                 contentDescription = "Akun / Login",
                                 tint = EuforiaText,
-                                modifier = Modifier.size(20.dp)
+                                modifier = Modifier.size(18.dp)
                             )
                         }
 
                         IconButton(
                             onClick = { isFullScreen = true },
-                            modifier = Modifier.size(34.dp)
+                            modifier = Modifier.size(30.dp)
                         ) {
                             Icon(
                                 imageVector = Icons.Rounded.Fullscreen,
                                 contentDescription = "Layar Penuh",
                                 tint = EuforiaText,
-                                modifier = Modifier.size(21.dp)
+                                modifier = Modifier.size(19.dp)
                             )
                         }
                     }

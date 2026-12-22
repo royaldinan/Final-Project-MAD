@@ -73,6 +73,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.view.WindowCompat
@@ -375,26 +376,25 @@ private fun SubscriptionScreen(onBack: () -> Unit) {
                     modifier = Modifier.fillMaxWidth()
                 )
 
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedTextField(
-                        value = email,
-                        onValueChange = { email = it },
-                        label = { Text("Email Bisnis") },
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
-                        singleLine = true,
-                        colors = fieldColors,
-                        modifier = Modifier.weight(1f)
-                    )
-                    OutlinedTextField(
-                        value = phone,
-                        onValueChange = { phone = it },
-                        label = { Text("WhatsApp") },
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Phone),
-                        singleLine = true,
-                        colors = fieldColors,
-                        modifier = Modifier.weight(1f)
-                    )
-                }
+                OutlinedTextField(
+                    value = email,
+                    onValueChange = { email = it },
+                    label = { Text("Email Bisnis") },
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email),
+                    singleLine = true,
+                    colors = fieldColors,
+                    modifier = Modifier.fillMaxWidth()
+                )
+
+                OutlinedTextField(
+                    value = phone,
+                    onValueChange = { phone = it },
+                    label = { Text("WhatsApp") },
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Phone),
+                    singleLine = true,
+                    colors = fieldColors,
+                    modifier = Modifier.fillMaxWidth()
+                )
 
                 // Password Input for Contract PIN / Verification
                 OutlinedTextField(
@@ -535,10 +535,23 @@ private fun SubscriptionScreen(onBack: () -> Unit) {
                 ) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Text("Target Kuota Konten / Bulan", color = EuforiaText, fontSize = 13.sp, fontWeight = FontWeight.Medium)
-                        Text("$videoQuota Video K3 & Dokumentasi", color = EuforiaAccent, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                        Text(
+                            text = "Target Kuota Konten / Bulan",
+                            color = EuforiaText,
+                            fontSize = 13.sp,
+                            fontWeight = FontWeight.Medium,
+                            modifier = Modifier.weight(1f)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = "$videoQuota Video / bln",
+                            color = EuforiaAccent,
+                            fontSize = 13.sp,
+                            fontWeight = FontWeight.Bold
+                        )
                     }
                     Slider(
                         value = videoQuotaSlider,
@@ -623,7 +636,7 @@ private fun SubscriptionScreen(onBack: () -> Unit) {
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Column {
+                    Column(modifier = Modifier.weight(1f)) {
                         Text("Estimasi Total Kontrak ($contractMonths bln)", color = EuforiaMuted, fontSize = 12.sp)
                         Text(
                             text = "Rp${"%.1f".format(estimatedTotal).replace(".", ",")} juta",
@@ -632,11 +645,13 @@ private fun SubscriptionScreen(onBack: () -> Unit) {
                             fontWeight = FontWeight.Bold
                         )
                     }
+                    Spacer(modifier = Modifier.width(12.dp))
                     Text(
                         text = selectedTier.title,
                         color = EuforiaBrand,
                         fontSize = 12.sp,
-                        fontWeight = FontWeight.SemiBold
+                        fontWeight = FontWeight.SemiBold,
+                        textAlign = TextAlign.End
                     )
                 }
 
